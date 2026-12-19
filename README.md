@@ -4,7 +4,7 @@
 
 ### Hi, I’m **IsentoxP**
 
-<sub>Building calm, lightweight, ad-free software for living-room TVs and desktop setups — no bloat, no trackers, no accounts.</sub>
+<sub>Building no-bullshit software.</sub>
 
 <br>
 
