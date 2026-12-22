@@ -4,7 +4,7 @@
 
 <br><br>
 
-<a href="https://github.com/IsentoxP/clearTV"><img src="assets/cleartv.webp" alt="clearTV: a calm, ad-free home screen for Fire TV" width="100%"></a>
+<a href="https://github.com/IsentoxP/clearTV"><img src="assets/card-cleartv.webp" alt="clearTV: a calm, ad-free home screen for Fire TV" width="100%"></a>
 
 Your apps, your inputs, a clock and the weather. Nothing else.<br>About 0.3 MB of pure Java, with an optional, reversible debloat and on-device DNS filter. No root.
 
@@ -18,7 +18,7 @@ Your apps, your inputs, a clock and the weather. Nothing else.<br>About 0.3 MB o
 
 <br><br>
 
-<a href="https://github.com/IsentoxP/AutoTVSwitch"><img src="assets/autotvswitch.webp" alt="AutoTVSwitch: from desk to TV and back in one click, on Windows" width="100%"></a>
+<a href="https://github.com/IsentoxP/AutoTVSwitch"><img src="assets/card-autotvswitch.webp" alt="AutoTVSwitch: from desk to TV and back in one click, on Windows" width="100%"></a>
 
 Switches displays, audio and HDR together, then puts every monitor back where it was.<br>Optionally wakes and controls an Android TV or Fire TV over ADB.
 
